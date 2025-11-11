@@ -29,9 +29,12 @@ public class SFXManager : MonoBehaviour
 
 
     //called in the PlayerController Script
+
     public void PlayerShoot()
     {
+        SFXaudioSource.pitch = Random.Range(0.7f, 1.1f); // Temporary variation
         SFXaudioSource.PlayOneShot(playerShoot);
+        SFXaudioSource.pitch = 1.0f; // Reset immediately after
     }
 
     //called in the PlayerController Script
@@ -57,12 +60,19 @@ public class SFXManager : MonoBehaviour
     {
         BgMusicAudioSource.clip = BgMusicTitleScreen;
         BgMusicAudioSource.Play();
+        BgMusicAudioSource.pitch = 1.0f;
     }
 
     public void BGMusicGameplay()
     {
         BgMusicAudioSource.GetComponent<AudioSource>().clip = BgMusicGameplay;
         BgMusicAudioSource.Play();
+        BgMusicAudioSource.pitch= 1.0f;
+       
+    }
+    public void IncreasePitch()
+    {
+        BgMusicAudioSource.pitch += 0.05f;
 
     }
 }

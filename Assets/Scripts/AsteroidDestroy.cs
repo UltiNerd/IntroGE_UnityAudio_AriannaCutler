@@ -45,6 +45,8 @@ public class AsteroidDestroy : MonoBehaviour
 
         if (other.tag == "Bullet")
         {
+            if ((gameManager.score + 10) % 100 == 0) sfxManager.IncreasePitch();
+
             gameManager.score = gameManager.score += 10;
             Instantiate(explosion, this.transform.position, this.transform.rotation);
             Destroy(this.gameObject);
