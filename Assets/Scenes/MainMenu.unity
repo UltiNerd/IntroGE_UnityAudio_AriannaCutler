@@ -2938,7 +2938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4290a2498fc81b4894976a73ba08e84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerShoot: {fileID: 8300000, guid: 57d6ae8d213eb7649818a65e035db432, type: 3}
+  playerShoot: {fileID: 8300000, guid: 89efccf7ab63aca46ac62aec665fc3b2, type: 3}
   asteroidExplosion: {fileID: 8300000, guid: 50ce0f942fa12844f8d1f6498e7c1305, type: 3}
   playerDamage: {fileID: 8300000, guid: c61a75407b79f0447ba2405f98801a43, type: 3}
   playerExplosion: {fileID: 8300000, guid: a5c1083de8e9cbb4f9d281628411da27, type: 3}

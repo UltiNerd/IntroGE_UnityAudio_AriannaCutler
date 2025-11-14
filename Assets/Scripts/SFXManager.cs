@@ -32,27 +32,30 @@ public class SFXManager : MonoBehaviour
 
     public void PlayerShoot()
     {
-        SFXaudioSource.pitch = Random.Range(0.7f, 1.1f); // Temporary variation
+        SFXaudioSource.pitch = Random.Range(0.8f, 1.3f); 
         SFXaudioSource.PlayOneShot(playerShoot);
-        SFXaudioSource.pitch = 1.0f; // Reset immediately after
+         
     }
 
     //called in the PlayerController Script
     public void PlayerDamage()
     {
         SFXaudioSource.PlayOneShot(playerDamage);
+        SFXaudioSource.pitch = (1.0f);
     }
 
     //called in the PlayerController Script
     public void PlayerExplosion()
     {
         SFXaudioSource.PlayOneShot(playerExplosion);
+        SFXaudioSource.pitch = (1.0f);
     }
 
     //called in the AsteroidDestroy script
     public void AsteroidExplosion()
     {
         SFXaudioSource.PlayOneShot(asteroidExplosion);
+        SFXaudioSource.pitch = (1.0f);
     }
 
     
@@ -72,7 +75,7 @@ public class SFXManager : MonoBehaviour
     }
     public void IncreasePitch()
     {
-        BgMusicAudioSource.pitch += 0.05f;
+        BgMusicAudioSource.pitch += 0.07f;
 
     }
 }
